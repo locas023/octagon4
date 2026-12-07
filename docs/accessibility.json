@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-12-07T12:31:38.622Z",
+  "results": [
+    {
+      "path": "/notifications",
+      "width": 360,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "path": "/notifications",
+      "width": 768,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "path": "/notifications",
+      "width": 1280,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "path": "/settings",
+      "width": 360,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "path": "/settings",
+      "width": 768,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "path": "/settings",
+      "width": 1280,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "path": "/objects/anna-11",
+      "width": 360,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "path": "/objects/anna-11",
+      "width": 768,
+      "overflow": false,
+      "violations": []
+    },
+    {
+      "path": "/objects/anna-11",
+      "width": 1280,
+      "overflow": false,
+      "violations": []
+    }
+  ]
+}
